@@ -1,5 +1,6 @@
 ## Brendan Carey
-Responsible for
+* Strengths: SQL, Databases
+* Task: Backend
 
 ## Christian Devivo
 Responsible for
@@ -10,8 +11,8 @@ Responsible for
 ## Elijah Maze
 Director of Jugma Cafe
 
-# Iman Shanawani
+## Iman Shanawani
 Responsible for
 
-# Mike Wang
+## Mike Wang
 Responsible for
