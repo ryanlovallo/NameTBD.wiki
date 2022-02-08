@@ -1,7 +1,5 @@
 ## Brendan Carey
-* Strengths
-***
-: SQL, Databases
+* Strengths: SQL, Databases
 * Task: Backend
 
 ## Christian Devivo
