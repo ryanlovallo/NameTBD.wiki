@@ -1,13 +1,13 @@
-# Brendan Carey
+## Brendan Carey
 Responsible for
 
-# Christian Devivo
+## Christian Devivo
 Responsible for
 
-# Ryan Lovallo
+## Ryan Lovallo
 Responsible for
 
-# Elijah Maze
+## Elijah Maze
 Director of Jugma Cafe
 
 # Iman Shanawani
