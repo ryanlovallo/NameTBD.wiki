@@ -1,12 +1,12 @@
-## Brendan Carey
+### Brendan Carey
 * Strengths: SQL, Databases
 * Task: Backend
 
-## Christian Devivo
+### Christian Devivo
 * Strengths: Python, Distributed Systems
 * Task: Frontend
 
-## Ryan Lovallo
+### Ryan Lovallo
 * Strengths: Operating Systems, Social Media
 * Task: Backend
 
