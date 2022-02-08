@@ -1,6 +1,6 @@
-## Welcome to the NameTBD wiki!
+# Welcome to the NameTBD wiki!
 
-# Table of Contents:
+## Table of Contents:
 0. Getting Started
 1. Model & Engine
 2. APIs and Controller
