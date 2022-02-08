@@ -10,15 +10,15 @@
 * Strengths: Operating Systems, Social Media
 * Task: Backend
 
-## Elijah Maze
+### Elijah Maze
 * Strengths: C++, Network Programming
 * Task: Backend
 * Director of Jugma Cafe
 
-## Iman Shanawani
+### Iman Shanawani
 * Strengths: UI/UX Development
 * Task: Frontend UI/UX
 
-## Mike Wang
+### Mike Wang
 * Strengths: Backend Web Development
 * Task: Frontend and Backend
