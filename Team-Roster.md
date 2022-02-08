@@ -3,16 +3,22 @@
 * Task: Backend
 
 ## Christian Devivo
-Responsible for
+* Strengths: Python, Distributed Systems
+* Task: Frontend
 
 ## Ryan Lovallo
-Responsible for
+* Strengths: Operating Systems, Social Media
+* Task: Backend
 
 ## Elijah Maze
-Director of Jugma Cafe
+* Strengths: C++, Network Programming
+* Task: Backend
+* Director of Jugma Cafe
 
 ## Iman Shanawani
-Responsible for
+* Strengths: UI/UX Development
+* Task: Frontend UI/UX
 
 ## Mike Wang
-Responsible for
+* Strengths: Backend Web Development
+* Task: Frontend and Backend
