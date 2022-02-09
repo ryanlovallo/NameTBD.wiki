@@ -14,4 +14,28 @@ Our frontend will be built using Swift and SwiftUI. Upon opening the app, the fr
 
 ### Filtering System
 
-#### Database Schema
+### Database Schema
+
+We will host a MySQL relational database on our backend, with the following tables and schema:
+    USERS
+        + userID
+        + password
+        + profile picture
+        + bio
+        + tags
+
+    SAVED-PROFILES
+        + userID
+        + saved_userID
+
+    PREFERENCES
+        + userID
+        + employer
+        + age 
+        + gender
+        + industry
+        + education
+        + city, state
+        + interests
+
+
