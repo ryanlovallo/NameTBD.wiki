@@ -24,5 +24,6 @@
  + Pandas
  + uuid
  + sha512
+ + hashlib
 
 
