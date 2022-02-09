@@ -2,6 +2,20 @@
 
 ![image](https://user-images.githubusercontent.com/55997843/153104028-92d0ff22-e8fa-440c-81d9-17e330534a19.png)
 
+Multipeer Connectivity
+
+Our application will utilize [Apple’s Multipeer Connectivity Framework](https://developer.apple.com/documentation/multipeerconnectivity) which allows up to 8 devices to connect to a single device at a time. When the app is open and the user is logged in, an [MCSession](https://developer.apple.com/documentation/multipeerconnectivity/mcsession) will be open. The first time a user activates the app, an [MCPeerID](https://developer.apple.com/documentation/multipeerconnectivity/mcpeerid) will be created that is unique to the user. This identifier will be stored in our database and will remain constant and will be used to initialize an MCSession when the app is opened. MCPeerID’s will serve as a user’s UserID in the USERS table.
+
+(UserID, MCPeerID, and Peer ID will all represent the same identifier)
+
+Profile Search
+
+Our application will utilize the [MCBrowserViewController](https://developer.apple.com/documentation/multipeerconnectivity/mcbrowserviewcontroller) class to view users in the area. The delegate object of type [MCBrowserViewControllerDelegate](https://developer.apple.com/documentation/multipeerconnectivity/mcbrowserviewcontrollerdelegate) will allow for the application to access a list of all users available for invitation. The front end will take this list of MCPeerIDs and send it in a request to the backend for filtering. The backend will check the information in the database for these peer IDs against the user’s filter preferences to determine if the profile will then be sent. Since these peer IDs are unique to each user, they will correspond to the user’s actual unique ID in the database.
+
+Filtering and Information Exchange
+
+The backend will receive a list of user ID’s nearby as well as the current user’s ID. Each user ID will be passed into our filtering algorithm with the main user ID. If both of the users’s profile information pass each others filtered preferences, they will be sent a JSON of the opposite user’s profile.
+
 # Engine Architecture
 
 ## Engine Overview
