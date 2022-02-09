@@ -18,6 +18,7 @@ The backend will receive a list of user ID’s nearby as well as the current use
 
 ## Favoriting New Matches and Viewing Saved Profiles
 
+After the filtering algorithm determines compatibility, each user will be sent the other's profile. Users have the option to either save 
 # Engine Architecture
 
 ## Engine Overview
