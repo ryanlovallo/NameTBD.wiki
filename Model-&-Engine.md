@@ -17,6 +17,8 @@ Our frontend will be built using Swift and SwiftUI. Upon opening the app, the fr
 ### Database Schema
 
 We will host a MySQL relational database on our backend, with the following tables and schema:
+    
+
     USERS
         + userID
         + password
