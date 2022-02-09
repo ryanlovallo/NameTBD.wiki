@@ -20,5 +20,7 @@
  + requests
  + json
  + time
+ + numpy
+ + Pandas
 
 
