@@ -1,16 +1,23 @@
 ## Front End
--- front end stuff --
+ + Multipeer Connectivity Framework
+ + Foundation framework
+ + UIKit
+ + Alamofire
+ + SDWebImage
+
 
 ## Back End
--- back end stuff --
+ + Flask
+ + gunicorn
+ + Nginx
+ + MariaDB/MySQL
 
-## Server Deployment
-The server is currently located at
+## Server
+ + Hosted on GCP
 
-To deploy any changes to the hosted server: 
-
-## Third-Party Dependencies (python packages)
-* dependency 1
-* dependency 2,...
+## Third-Party Dependencies (python libraries)
+ + requests
+ + json
+ + time
 
 
