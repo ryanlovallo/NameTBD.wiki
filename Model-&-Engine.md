@@ -4,7 +4,7 @@
 
 ## Multipeer Connectivity
 
-Our application will utilize [Apple’s Multipeer Connectivity Framework](https://developer.apple.com/documentation/multipeerconnectivity) which allows up to eight devices to connect to a single device at a time. When the app is open and the user is logged in, an [MCSession](https://developer.apple.com/documentation/multipeerconnectivity/mcsession) will be open. The first time a user activates the app, an [MCPeerID](https://developer.apple.com/documentation/multipeerconnectivity/mcpeerid) will be created that is unique to the user. This identifier will be stored in our database, will remain constant, and will be used to initialize an MCSession when the app is opened. MCPeerID’s will serve as a user’s UserID in the USERS table.
+Our application will utilize [Apple’s Multipeer Connectivity Framework](https://developer.apple.com/documentation/multipeerconnectivity) which allows up to eight devices to connect to a single device at a time. The first time a user activates the app, an [MCPeerID](https://developer.apple.com/documentation/multipeerconnectivity/mcpeerid) will be created that is unique to the user. This identifier will be stored in our database, will remain constant, and can be used to initialize an [MCSession](https://developer.apple.com/documentation/multipeerconnectivity/mcsession) when the app is opened. MCPeerID’s will serve as a user’s UserID in the USERS table.
 
 (UserID, MCPeerID, and Peer ID will all represent the same identifier)
 
