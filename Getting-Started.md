@@ -22,5 +22,7 @@
  + time
  + numpy
  + Pandas
+ + uuid
+ + sha512
 
 
