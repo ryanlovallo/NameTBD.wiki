@@ -45,5 +45,9 @@ We will host a MySQL relational database on our backend, with the following tabl
 
 As specified above, our frontend will communicated with our engine utilizing HTTP requests done through Swift. From there, Flask will route the request to the correct APIs. Our engine will contain the following API's:
 
-   #### _api/users/view_
-This route will be used for the initial query for nearby user profiles. A list of nearby userID's will be sent to this API, and using this list, the API will query the users table to get the information of the users. The information of these users will be sent to the filtering algorithm. 
+#### _api/users/view_
+This route will be used for the initial query for nearby user profiles. A list of nearby userID's will be sent to this API, and using this list, the API will query the users table to get the information of the users. The information of these users will be sent to the filtering algorithm in order to collect the correct profiles to send back to the frontend. After the filtering system has completed, all user profiles that have been deemed a match will be sent back to frontend to be displayed.
+
+   
+
+   
