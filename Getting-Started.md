@@ -4,8 +4,13 @@
  + UIKit
  + Alamofire
  + SDWebImage
- + 
-
+ + ViewAnimator 
+ + LoadinfShimmer 
+ + SwiftEntryKit 
+ + Alerts-and-pickers
+ + SPPermission 
+ + MessageViewController 
+ + WhatsNewKit 
 
 ## Back End
  + Flask
