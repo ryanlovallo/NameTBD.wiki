@@ -45,8 +45,17 @@ We will host a MySQL relational database on our backend, with the following tabl
 
 As specified above, our frontend will communicated with our engine utilizing HTTP requests done through Swift. From there, Flask will route the request to the correct APIs. Our engine will contain the following API's:
 
-#### _api/users/view_
-This route will be used for the initial query for nearby user profiles. A list of nearby userID's will be sent to this API, and using this list, the API will query the users table to get the information of the users. The information of these users will be sent to the filtering algorithm in order to collect the correct profiles to send back to the frontend. After the filtering system has completed, all user profiles that have been deemed a match will be sent back to frontend to be displayed.
+#### /api/users/view_
+This route will be used for the initial query for nearby user profiles. A list of nearby userID's will be sent to this API, and using this list, the API will query the USERS table to get the information of the users. The information of these users will be sent to the filtering algorithm in order to collect the correct profiles to send back to the frontend. After the filtering system has completed, all user profiles that have been deemed a match will be sent back to frontend to be displayed.
+
+#### /api/users/like
+Once profiles have displayed on the user side by the frontend, there will be an option to "like" a users profile. When a like is given to a profile, a request will be sent to this API in order to save the liked profile. This API will write to the SAVED-PROFILES table, saving the user's ID as well as the user ID of the profile you have liked. 
+
+#### /api/settings
+This API will allow you to change your profile as well as your preferences. The frontend will have a "settings" view, and when a change is made, a request will be sent to this API. If the change involves the password, profile_picture, bio, or tags, a query will be sent to the USERS table in order to change to the updated settings. If the change involves the user preferences, a query will be the sent to the PREFERENCES tables to update the information.
+
+#### /api/users/create
+When first using the app, the user will be able to create a profile. After entering the correct information, the userID, password, profile picture, bio, and tags will be sent to the API via POST request. This API will then query the database to add a new row corresponding to the created profile.
 
    
 
