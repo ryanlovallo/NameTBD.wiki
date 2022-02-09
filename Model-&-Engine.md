@@ -20,10 +20,6 @@ The backend will receive a list of user ID’s nearby as well as the current use
 
 If our filtering algorithm decides that the users are compatible, each user will be able to view their matches along with an indication of how closely the profile matches their search criteria. If they decide that they would like to save a profile for viewing at a later time, they optionally can do so. This decision will be reflected in users table in the database, which will determine which profiles to load when users view their saved matches.
 
-
-After the filtering algorithm determines compatibility, each user will be sent the other's profile. Users have the option to either save 
-# Engine Architecture
-
 ## Engine Overview
 ![image](https://user-images.githubusercontent.com/97640033/153103899-01b66dd7-6416-49aa-9312-627dc1678366.png)
 
