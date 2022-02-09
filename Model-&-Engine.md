@@ -41,3 +41,6 @@ We will host a MySQL relational database on our backend, with the following tabl
         + interests
 
 
+### API Routes
+
+
