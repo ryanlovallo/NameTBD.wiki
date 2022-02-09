@@ -16,6 +16,8 @@ Our application will utilize the [MCBrowserViewController](https://developer.app
 
 The backend will receive a list of user ID’s nearby as well as the current user’s ID. Each user ID will be passed into our filtering algorithm with the main user ID. If both of the users’s profile information pass each others filtered preferences, they will be sent a JSON of the opposite user’s profile.
 
+## Favoriting New Matches and Viewing Saved Profiles
+
 # Engine Architecture
 
 ## Engine Overview
