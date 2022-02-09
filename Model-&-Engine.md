@@ -12,4 +12,6 @@ Our frontend will be built using Swift and SwiftUI. Upon opening the app, the fr
 ## Backend/API Architecture
 ![image](https://user-images.githubusercontent.com/97640033/153110363-ef1dc70c-f5cf-4480-9640-6f95577d68c4.png)
 
+### Filtering System
+
 
