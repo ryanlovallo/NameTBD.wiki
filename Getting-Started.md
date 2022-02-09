@@ -16,7 +16,7 @@
  + [Flask](https://flask.palletsprojects.com/en/2.0.x/)
  + [gunicorn](https://gunicorn.org/)
  + [Nginx](https://www.nginx.com/)
- + [MariaDB](https://mariadb.org/)/[MySQL](https://www.mysql.com/)
+ + [MariaDB](https://mariadb.org/) / [MySQL](https://www.mysql.com/)
  + [Scikit-Learn](https://scikit-learn.org/stable/)
 
 ## Other Third-Party Dependencies (python libraries)
