@@ -10,13 +10,16 @@ Our application will utilize [Apple’s Multipeer Connectivity Framework](https:
 
 ### Profile Search
 
-Our application will utilize the [MCBrowserViewController](https://developer.apple.com/documentation/multipeerconnectivity/mcbrowserviewcontroller) class to view users in the area. The delegate object of type [MCBrowserViewControllerDelegate](https://developer.apple.com/documentation/multipeerconnectivity/mcbrowserviewcontrollerdelegate) will allow the application to access a list of all users available for an invitation. The front end will take this list of MCPeerIDs and send it in a request to the backend for filtering. The backend will check the information in the database for these peer IDs against the user’s filter preferences to determine if the profile will then be sent. Since these peer IDs are unique to each user, they will correspond to the user’s actual unique ID in the database.
+Our application will utilize the [MCBrowserViewController](https://developer.apple.com/documentation/multipeerconnectivity/mcbrowserviewcontroller) class to view users in the area. The delegate object of type [MCBrowserViewControllerDelegate](https://developer.apple.com/documentation/multipeerconnectivity/mcbrowserviewcontrollerdelegate) will allow the application to access a list of all users available for an invitation. The front end will take this list of MCPeerIDs and send it in a request to the backend for filtering. No connection or information exchange needs to happen between devices. The backend will check the information in the database for these peer IDs against the user’s filter preferences to determine if the profile will then be sent. Since these peer IDs are unique to each user, they will correspond to the user’s actual unique ID in the database.
 
 ## Filtering and Information Exchange
 
 The backend will receive a list of user ID’s nearby as well as the current user’s ID. Each user ID/main userID pair will be passed into our filtering algorithm to determine their compatibility. If both of the users’ profile information pass each other's filtered preferences, they will be sent a JSON of the opposite user’s profile.
 
-## Favoriting New Matches and Viewing Saved Profiles
+## Viewing and Saving Matches
+
+If our filtering algorithm decides that the users are compatible, each user will be able to view their matches along with an indication of how closely the profile matches their search criteria. If they decide that they would like to save a profile for viewing at a later time, they optionally can do so. This decision will be reflected in users table in the database, which will determine which profiles to load when users view their saved matches.
+
 
 After the filtering algorithm determines compatibility, each user will be sent the other's profile. Users have the option to either save 
 # Engine Architecture
