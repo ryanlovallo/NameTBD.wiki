@@ -6,4 +6,6 @@
 
 ![image](https://user-images.githubusercontent.com/97640033/153103899-01b66dd7-6416-49aa-9312-627dc1678366.png)
 
+Our frontend will be built using Swift and SwiftUI. Upon opening the app, the frontend will utilize the Multipeer Connectivity Framework provided by Apple to connect to other users within the vicinity. Once the connection between users has been established, the users will transfer their unique userID's to each other. The frontend will make a request to the backend Flask API server, with the lists of userID's connected with via JSON. The Flask server will process the request and send a query to the MySQL database, returning the desired user profiles to the frontend. 
+
 
