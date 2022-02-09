@@ -17,11 +17,8 @@
  + gunicorn
  + Nginx
  + MariaDB/MySQL
-
-## Server
- + Hosted on GCP
-
-## Third-Party Dependencies (python libraries)
+ + Scikit-Learn
+### Third-Party Dependencies (python libraries)
  + requests
  + json
  + time
@@ -30,5 +27,9 @@
  + uuid
  + sha512
  + hashlib
+
+## Server
+ + Hosted on GCP
+
 
 
