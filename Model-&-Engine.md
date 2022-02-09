@@ -13,7 +13,7 @@ Our frontend will be built using Swift and SwiftUI. Upon opening the app, the fr
 ![image](https://user-images.githubusercontent.com/97640033/153110363-ef1dc70c-f5cf-4480-9640-6f95577d68c4.png)
 
 ### Filtering System
-Our filtering system uses a decision tree to predict potential matches among users. The branches in our decision tree will be represented by a combination of the users and potential match’s information, and each leaf will decide whether the two users are a potential match. For each profile that a user receives via our peer to peer connection, we will filter that profile against the user’s own profile using our proprietary decision tree algorithm, only showing the user the profiles where there is a perceived strong match.
+Our filtering system uses a decision tree to predict potential matches among users. The branches in our decision tree will be represented by a combination of the user's and potential match’s information, and each leaf will decide whether the two users are a potential match. For each profile that a user receives via our peer to peer connection, we will filter that profile against the user’s own profile using our proprietary decision tree algorithm, only showing the user the profiles where there is a perceived strong match.
 ### Database Schema
 
 We will host a MySQL relational database on our backend, with the following tables and schema:
