@@ -13,7 +13,6 @@
 ### Elijah Maze
 * Strengths: C++, Network Programming
 * Task: Backend
-* Director of Jugma Cafe
 
 ### Iman Shanawani
 * Strengths: UI/UX Development
