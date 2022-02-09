@@ -18,7 +18,8 @@
  + Nginx
  + MariaDB/MySQL
  + Scikit-Learn
-### Third-Party Dependencies (python libraries)
+
+## Other Third-Party Dependencies (python libraries)
  + requests
  + json
  + time
