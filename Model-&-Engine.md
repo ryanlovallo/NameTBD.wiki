@@ -45,7 +45,7 @@ We will host a MySQL relational database on our backend, with the following tabl
         + bio
         + tags
 
-    SAVED-PROFILES
+    SAVED
         + userID
         + saved_userID
 
