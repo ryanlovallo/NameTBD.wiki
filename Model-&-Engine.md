@@ -49,7 +49,7 @@ We will host a MySQL relational database on our backend, with the following tabl
         + userID
         + saved_userID
 
-    PREFERENCES
+    INFO
         + userID
         + employer
         + age 
