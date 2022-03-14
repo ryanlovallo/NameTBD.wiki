@@ -37,6 +37,9 @@ We will host a MySQL relational database on our backend, with the following tabl
 
     USERS
         + userID
+        + name
+        + phone number
+        + email
         + password
         + profile picture
         + bio
