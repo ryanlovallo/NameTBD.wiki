@@ -23,7 +23,7 @@ json format: {
 
 }
 ```
-The frontend will send a **list** of nearby userID's (the MPC ID), with the json key being "ids". The back end will then send back a dictionary with a single key called 'users'. Under this user key will be a list of tuples, with each tuple corresponding to one users information.
+The frontend will send a **list** of nearby userID's (the MPC ID), with the json key being "ids". The back end will then send back a dictionary with a single key called 'users'. Under this user key will be a list of tuples, with each tuple corresponding to one users information. Each tuple will have all the information on a user in the following order: userID, username, phone number, email, password, bio, tags, profile picture.
 
 #### ip/likeprofile/
 Request type: POST
