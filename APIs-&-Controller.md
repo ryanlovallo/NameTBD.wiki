@@ -15,3 +15,5 @@ This API will allow you to change your profile as well as your preferences. The 
 When first using the app, the user will be able to create a profile. After entering the correct information, the userID, password, profile picture, bio, and tags will be sent to the API via POST request. This API will then query the database to add a new row corresponding to the created profile.
 
 ### API Request formats
+####server/getusers/
+
