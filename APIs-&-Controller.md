@@ -26,6 +26,6 @@ The frontend will send a **list** of nearby userID's (the MPC ID), with the json
 Request type: POST
 
 json format: {
-``
+`sgsdfgsdfg`
 }
 
