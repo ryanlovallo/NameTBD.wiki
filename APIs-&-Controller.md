@@ -20,14 +20,17 @@ Request type: GET
 ```
 json format: {
     "ids": 
+
 }
 ```
 The frontend will send a **list** of nearby userID's (the MPC ID), with the json key being "ids". the back end will then send back a dictionary with a single key called 'users'. Under this user key will be a list of tuples, with each tuple corresponding to one users information.
 
 #### ip/likeprofile/
 Request type: POST
-
+```
 json format: {
-`sgsdfgsdfg`
+  "userID":
+  "liked":
 }
+```
 
