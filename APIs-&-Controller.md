@@ -23,7 +23,7 @@ json format: {
 
 }
 ```
-The frontend will send a **list** of nearby userID's (the MPC ID), with the json key being "ids". the back end will then send back a dictionary with a single key called 'users'. Under this user key will be a list of tuples, with each tuple corresponding to one users information.
+The frontend will send a **list** of nearby userID's (the MPC ID), with the json key being "ids". The back end will then send back a dictionary with a single key called 'users'. Under this user key will be a list of tuples, with each tuple corresponding to one users information.
 
 #### ip/likeprofile/
 Request type: POST
@@ -35,3 +35,25 @@ json format: {
 ```
 This route will be used to add a like to another users the profile. The frontend will send a post request with a json containing two key-value pairs. The first key "userID", will contain the userID of the user that is liking the profile, and the "liked" key will contain the userID of the liked profile. 
 
+#### ip/getlikes/
+Request type: GET
+```
+json format: {
+   "id":  
+}
+```
+This route will return all of the profiles of the user's liked profiles. The frontend will send a GET request with a json containing one key value pair, with the key being called "id", and the value corresponding to that user's userID. The back end will then send back a dictionary with a single key called 'users'. Under this user key will be a list of tuples, with each tuple corresponding to one users information.
+
+#### ip/createuser/
+Request type: POST
+```
+json format: {
+  'userID': integer,
+  'password': string,
+  'username': string,
+  'number': string,
+  'profpic': string,
+  'email': string
+}
+```
+This route will allow a user to register with the app's backend. The frontend will send a post request to the back end with the above json object. 
