@@ -57,3 +57,12 @@ json format: {
 }
 ```
 This route will allow a user to register with the app's backend. The frontend will send a post request to the back end with the above json object. 
+
+#### ip/getprofile/
+Request type: GET
+```
+json format: {
+  'id': integer
+}
+```
+This route will allow for the fetching of the information of a single user. The front end will send a json object containing a single key, "id", with the corresponding value being the userID of the desired profile. The back end will return to the front end a dictionary containing the key "user", which will contain a tuple of the desired user's information, in the same order as getusers/ does. 
