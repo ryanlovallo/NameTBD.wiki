@@ -15,5 +15,16 @@ This API will allow you to change your profile as well as your preferences. The 
 When first using the app, the user will be able to create a profile. After entering the correct information, the userID, password, profile picture, bio, and tags will be sent to the API via POST request. This API will then query the database to add a new row corresponding to the created profile.
 
 ### API Request formats
-#### server/getusers/
+#### ip/getusers/
+Request type: GET
+json format: {
+    "ids": 
+}
+The frontend will send a **list** of nearby userID's (the MPC ID), with the json key being "ids". the back end will then send back a dictionary with a single key called 'users'. Under this user key will be a list of tuples, with each tuple corresponding to one users information.
+
+#### ip/likeprofile/
+Request type: POST
+json format: {
+``
+}
 
