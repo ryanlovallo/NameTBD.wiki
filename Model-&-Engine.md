@@ -41,8 +41,6 @@ We will host a MySQL relational database on our backend, with the following tabl
         + phone number
         + email
         + password
-        + profile picture
-        + bio
         + tags
 
     SAVED
@@ -56,9 +54,10 @@ We will host a MySQL relational database on our backend, with the following tabl
         + gender
         + industry
         + education
-        + city, state
+        + location
         + interests
-
+        + profile pic
+        + bio
 
    
 
