@@ -33,4 +33,5 @@ json format: {
   "liked":
 }
 ```
+This route will be used to add a like to another users the profile. The frontend will send a post request with a json containing two key-value pairs. The first key "userID", will contain the userID of the user that is liking the profile, and the "liked" key will contain the userID of the liked profile. 
 
