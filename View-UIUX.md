@@ -6,6 +6,7 @@ Figma: [link](https://www.figma.com/file/ogM7M2UAP8wxBHUQmg0Cy3/Portfolio-EECS-4
 ## Home page 
 + Button to activate connection
 + Links to your profile page, and liked users page
++ [code](https://github.com/ryanlovallo/NameTBD/blob/main/PortfolioApp/PortfolioApp/ProfileView.swift#L10)
 ![](https://user-images.githubusercontent.com/47098558/159078668-9d9547ca-39c6-444f-bd6d-53ccfd1682a2.png)
 
 ## Potential connections page
@@ -18,7 +19,7 @@ Figma: [link](https://www.figma.com/file/ogM7M2UAP8wxBHUQmg0Cy3/Portfolio-EECS-4
 + Your profile page and another user's is nearly identical, except for an edit profile link on your profile, and a like/unlike button on another user's profile
 + Shows name, information, bio, and other relevant networking information
 + Links to the home page, and liked users page
-[code](https://github.com/ryanlovallo/NameTBD/blob/main/PortfolioApp/PortfolioApp/ProfileView.swift#L10)
++ [code](https://github.com/ryanlovallo/NameTBD/blob/main/PortfolioApp/PortfolioApp/ProfileView.swift#L10)
 ![](https://user-images.githubusercontent.com/47098558/159079980-d1d61c2a-a5a0-4281-bbd5-17aa34d59011.png)
 
 ## Liked users page
