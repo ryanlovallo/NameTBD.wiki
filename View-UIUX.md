@@ -1,6 +1,7 @@
-# UI/UX
 
 Figma: [link](https://www.figma.com/file/ogM7M2UAP8wxBHUQmg0Cy3/Portfolio-EECS-441?node-id=0%3A1)
+
+#Core UI
 
 ## Home page 
 + Button to activate connection
@@ -25,5 +26,11 @@ Figma: [link](https://www.figma.com/file/ogM7M2UAP8wxBHUQmg0Cy3/Portfolio-EECS-4
 + Links to your profile page and the home page
 ![](https://user-images.githubusercontent.com/47098558/159080469-78681770-9de3-4463-a891-277d9ebb56a4.png)
 
+# Additional features
+
 ## Edit profile page
 + Fields to edit and update all your networking information![](https://user-images.githubusercontent.com/47098558/159081110-aff86412-f159-4803-bc62-63c1340f5260.png) ![](https://user-images.githubusercontent.com/47098558/159081316-35877944-85ef-4003-9e64-eb388f0b3a0b.png)
+
+## Create profile page
++ Fields to fill out basic information about yourself when signing up (you can fill our the rest of your networking information after your profile has already been created)
+![](https://user-images.githubusercontent.com/47098558/159081910-7f88b854-3fb2-43d1-a573-dc04eb2abffc.png)
