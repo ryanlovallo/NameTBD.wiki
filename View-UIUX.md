@@ -12,3 +12,9 @@ Figma: [link](https://www.figma.com/file/ogM7M2UAP8wxBHUQmg0Cy3/Portfolio-EECS-4
 + You can like a profile, or click to take you to their profile page
 + Links to your profile page, and liked users page
 ![](https://user-images.githubusercontent.com/47098558/159079148-87b38797-733e-40ae-ab31-0ff17c4d6de5.png)
+
+## Profile page
++ Your profile page and another user's is nearly identical, except for an edit profile link on your profile
++ Shows name, information, bio, and other relevant networking information
++ Links to the home page, and liked users page
+![](https://user-images.githubusercontent.com/47098558/159079980-d1d61c2a-a5a0-4281-bbd5-17aa34d59011.png)
