@@ -37,5 +37,5 @@ Figma: [link](https://www.figma.com/file/ogM7M2UAP8wxBHUQmg0Cy3/Portfolio-EECS-4
 
 ## Login page
 + Simple login page with login options
-+ If you have unfortunately misremembered your password, there is a link to reset that as well
++ If you have unfortunately misremembered your password, there is a link to reset that as well <br>
 ![](https://user-images.githubusercontent.com/47098558/159082181-572d59a8-4c81-4b78-911c-9e9250885511.png)
