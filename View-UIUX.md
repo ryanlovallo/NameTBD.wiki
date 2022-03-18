@@ -34,3 +34,8 @@ Figma: [link](https://www.figma.com/file/ogM7M2UAP8wxBHUQmg0Cy3/Portfolio-EECS-4
 ## Create profile page
 + Fields to fill out basic information about yourself when signing up (you can fill our the rest of your networking information after your profile has already been created)
 ![](https://user-images.githubusercontent.com/47098558/159081910-7f88b854-3fb2-43d1-a573-dc04eb2abffc.png)
+
+## Login page
++ Simple login page with login options
++ If you have unfortunately misremembered your password, there is a link to reset that as well!
+![](https://user-images.githubusercontent.com/47098558/159082181-572d59a8-4c81-4b78-911c-9e9250885511.png)
