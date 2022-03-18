@@ -24,3 +24,6 @@ Figma: [link](https://www.figma.com/file/ogM7M2UAP8wxBHUQmg0Cy3/Portfolio-EECS-4
 + Click on a user to navigate to their profile page
 + Links to your profile page and the home page
 ![](https://user-images.githubusercontent.com/47098558/159080469-78681770-9de3-4463-a891-277d9ebb56a4.png)
+
+## Edit profile page
++ Fields to edit and update all your networking information![](https://user-images.githubusercontent.com/47098558/159081110-aff86412-f159-4803-bc62-63c1340f5260.png)
