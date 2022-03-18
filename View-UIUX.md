@@ -6,3 +6,9 @@ Figma: [link](https://www.figma.com/file/ogM7M2UAP8wxBHUQmg0Cy3/Portfolio-EECS-4
 + Button to activate connection
 + Links to your profile page, and liked users page
 ![](https://user-images.githubusercontent.com/47098558/159078668-9d9547ca-39c6-444f-bd6d-53ccfd1682a2.png)
+
+## Potential connections page
++ When the proximity tool is on, you can see all potential connections
++ You can like a profile, or click to take you to their profile page
++ Links to your profile page, and liked users page
+![](https://user-images.githubusercontent.com/47098558/159079148-87b38797-733e-40ae-ab31-0ff17c4d6de5.png)
