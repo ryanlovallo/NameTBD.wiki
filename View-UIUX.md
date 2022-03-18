@@ -42,4 +42,4 @@ Figma: [link](https://www.figma.com/file/ogM7M2UAP8wxBHUQmg0Cy3/Portfolio-EECS-4
 
 ## Forgot password page
 + Oof! This isn't the best place to be, maybe put your password in your notes next time
-+ This page contains simple instructions to reset your password so you can continue to log in to the app ![](https://user-images.githubusercontent.com/47098558/159082469-e67e549e-38b0-4e76-ac87-148633aa2961.png)
++ This page contains simple instructions to reset your password so you can continue to log in to the app <br> ![](https://user-images.githubusercontent.com/47098558/159082469-e67e549e-38b0-4e76-ac87-148633aa2961.png)
