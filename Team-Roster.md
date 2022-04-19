@@ -9,7 +9,8 @@
 
 ### Ryan Lovallo
 * Strengths: Operating Systems, Social Media
-* Task: Backend
+* Task: Full-stack
+Ryan was involved in many stages of the project, with a majority of the focus being project management and front-end development. Additionally, Ryan helped present and record the presentations and demos held for the product.
 
 ### Elijah Maze
 * Strengths: C++, Network Programming
