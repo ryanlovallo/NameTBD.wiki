@@ -14,6 +14,9 @@ This API allows a user to edit their profile. It receives the users current prof
 #### /api/getprofile
 Simply queries the USER and INFO tables, and returns to the frontend all the data that is to be displayed on a user's profile page in JSON. The frontend does the rest. [code](https://github.com/ryanlovallo/NameTBD/blob/main/backend/app/views.py#L106)
 
+#### /api/getNearbyProfile
+Receives the userID of a nearby profile, and queries the USER and INFO tables for that user's information to be displayed. It then decides wheat level of match the nearby user is with the current user, and send the user's information, along with the match level, to the frontend in JSON to be displayed to the user.[code](https://github.com/ryanlovallo/NameTBD/blob/main/backend/app/views.py#L122)
+
 ### API Request formats
 #### ip/getusers/
 Request type: GET
