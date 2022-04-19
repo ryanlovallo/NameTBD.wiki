@@ -2,8 +2,8 @@
 
 As specified above, our frontend will communicated with our engine utilizing HTTP requests done through Swift. From there, Flask will route the request to the correct APIs. Our engine will contain the following API's:
 
-#### /api/users/view_
-This route will be used for the initial query for nearby user profiles. A list of nearby userID's will be sent to this API, and using this list, the API will query the USERS table to get the information of the users. The information of these users will be sent to the filtering algorithm in order to collect the correct profiles to send back to the frontend. After the filtering system has completed, all user profiles that have been deemed a match will be sent back to frontend to be displayed.
+#### /api/getusers/
+This route will be used for the initial query for nearby user profiles. A list of userID's will be sent to this API, and using this list, the API will query the USERS table to get the information of the users. The users that are returned from this query are then sent to be displayed on the frontend. [code](https://github.com/ryanlovallo/NameTBD/blob/main/backend/app/views.py#L12)
 
 #### /api/users/like
 Once profiles have displayed on the user side by the frontend, there will be an option to "like" a users profile. When a like is given to a profile, a request will be sent to this API in order to save the liked profile. This API will write to the SAVED-PROFILES table, saving the user's ID as well as the user ID of the profile you have liked. 
