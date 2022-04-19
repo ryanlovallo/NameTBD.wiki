@@ -6,6 +6,7 @@
 ### Christian Devivo
 * Strengths: Python, Distributed Systems
 * Task: Frontend
+* Christian figured out how the app could connect multiple nearby users at once by working with Apple’s Multipeer Connectivity Library. Christian developed the front end for this feature and also helped on both front end and back end for a few other features. When Christian was not coding, he helped with project management.
 
 ### Ryan Lovallo
 * Strengths: Operating Systems, Social Media
