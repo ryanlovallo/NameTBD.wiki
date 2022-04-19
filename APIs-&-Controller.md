@@ -3,16 +3,16 @@
 As specified above, our frontend will communicated with our engine utilizing HTTP requests done through Swift. From there, Flask will route the request to the correct APIs. Our engine will contain the following API's:
 
 #### /api/getusers/
-This route will be used for the initial query for nearby user profiles. A list of userID's will be sent to this API, and using this list, the API will query the USERS table to get the information of the users. The users that are returned from this query are then sent to be displayed on the frontend. [code](https://github.com/ryanlovallo/NameTBD/blob/main/backend/app/views.py#L12)
+This route will be used for the initial query for nearby user profiles. A list of userID's will be sent to this API, and using this list, the API will query the USERS table to get the information of the users. The users that are returned from this query, represented in JSON, are then sent to be displayed on the frontend. [code](https://github.com/ryanlovallo/NameTBD/blob/main/backend/app/views.py#L12)
 
-#### /api/users/like
-Once profiles have displayed on the user side by the frontend, there will be an option to "like" a users profile. When a like is given to a profile, a request will be sent to this API in order to save the liked profile. This API will write to the SAVED-PROFILES table, saving the user's ID as well as the user ID of the profile you have liked. 
+#### /api/likeprofile
+Simple receives the userID of the current user, and the userID of another user, and adds into the SAVED databased the the current user likes the profile of the other. Returns nothing to the frontend.[code](https://github.com/ryanlovallo/NameTBD/blob/main/backend/app/views.py#L29)
 
-#### /api/settings
-This API will allow you to change your profile as well as your preferences. The frontend will have a "settings" view, and when a change is made, a request will be sent to this API. If the change involves the password, profile_picture, bio, or tags, a query will be sent to the USERS table in order to change to the updated settings. If the change involves the user preferences, a query will be the sent to the PREFERENCES tables to update the information.
+#### /api/editprofile
+This API allows a user to edit their profile. It receives the users current profile information, and any modification they would like to make,  in JSON, and updates the INFO table with all this information. It does not return anything to the frontend, but when a users page is displayed it is updated with the new information [code](https://github.com/ryanlovallo/NameTBD/blob/main/backend/app/views.py#L82)
 
-#### /api/users/create
-When first using the app, the user will be able to create a profile. After entering the correct information, the userID, password, profile picture, bio, and tags will be sent to the API via POST request. This API will then query the database to add a new row corresponding to the created profile.
+#### /api/getprofile
+Simply queries the USER and INFO tables, and returns to the frontend all the data that is to be displayed on a user's profile page in JSON. The frontend does the rest. [code](https://github.com/ryanlovallo/NameTBD/blob/main/backend/app/views.py#L106)
 
 ### API Request formats
 #### ip/getusers/
