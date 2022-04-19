@@ -1,3 +1,8 @@
+### How to build and run
+
+Clone GitHub repo source code. Open Xcode Workspace, trust developer certificate, and then run in IDE on any iPhone newer than the iPhone 13. 
+
+
 ## Front End
  + [Multipeer Connectivity Framework](https://developer.apple.com/documentation/multipeerconnectivity)
  + [Foundation framework](https://get.foundation/)
