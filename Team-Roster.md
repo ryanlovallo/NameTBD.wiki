@@ -1,6 +1,7 @@
 ### Brendan Carey
 * Strengths: SQL, Databases
 * Task: Backend
+* Worked on both the front end and back end of the app. Set up the backend server and database architecture as well as several of the API routes. Additionally, integrated the frontend and the backend of the app together, as well as combining the MPC system into the nearby users views. 
 
 ### Christian Devivo
 * Strengths: Python, Distributed Systems
