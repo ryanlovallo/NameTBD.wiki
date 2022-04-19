@@ -17,6 +17,10 @@ Simply queries the USER and INFO tables, and returns to the frontend all the dat
 #### /api/getNearbyProfile
 Receives the userID of a nearby profile, and queries the USER and INFO tables for that user's information to be displayed. It then decides wheat level of match the nearby user is with the current user, and send the user's information, along with the match level, to the frontend in JSON to be displayed to the user.[code](https://github.com/ryanlovallo/NameTBD/blob/main/backend/app/views.py#L122)
 
+
+#### /api/getlikes
+Receives a userID, and queries the SAVED table for a list of the users the current user has liked, and then queries the USER and INFO tables for those users' information, and returns that information to the frontend in JSON. [code](https://github.com/ryanlovallo/NameTBD/blob/main/backend/app/views.py#L122)
+
 ### API Request formats
 #### ip/getusers/
 Request type: GET
