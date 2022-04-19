@@ -15,10 +15,12 @@
 ### Elijah Maze
 * Strengths: C++, Network Programming
 * Task: Backend
+* Elijah worked mostly on the backend, helping Brendan set up the database structure and initial API routes. He then worked to maintain the API routes when necessary due to changes on the frontend, and added functionality and new routes as needed.
 
 ### Iman Shanawani
 * Strengths: UI/UX Development
 * Task: Frontend UI/UX
+* Iman was primarily focused on setting up the UI/UX. She mocked up the figma, and the overall flow structure of the app. She also worked on frontend development.
 
 ### Mike Wang
 * Strengths: Backend Web Development
